@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zakidasouki096-ops.github.io/ibs-daily-symptom-tracker/sitemap.xml
